@@ -164,31 +164,17 @@ These screenshots provide supporting evidence of the design, testbench, and simu
 
 ## 12. Project Folder Structure
 
-```text
-SWYNEX-Simulate-Testbench/
-│
-├── Input/
-│   ├── practice-data.csv
-│   ├── data-dictionary.csv
-│   └── validation-template.csv
-│
-├── Testbench/
-│   ├── design.sv
-│   └── testbench.sv
-│
-├── Evidence/
-│   ├── Design_Code.png
-│   ├── Testbench_Code.png
-│   ├── Output_First_8.png
-│   ├── Output_Last_8.png
-│   ├── Normal_Case.png
-│   ├── Missing_Input.png
-│   └── Constraint_Violation.png
-│
-└── Documentation/
-    ├── validation-results.csv
-    └── README.md
-```
+- design.sv – Verilog design module
+- testbench.sv – Verilog testbench
+- practice-data.csv – Original practice dataset
+- data-dictionary.csv – Input field descriptions
+- validation-template.csv – Original validation template
+- validation-results.csv – Completed validation results
+- README.md – Project documentation
+- Design_code.png – Design code evidence
+- Testbench_code1.png and Testbench_code2.png – Testbench evidence
+- Simulation output screenshots – Validation evidence
+
 
 ## 13. Assumptions
 
